@@ -7,7 +7,7 @@
 <a href="mailto:oluwafisayojoel@gmail.com">Email</a> &nbsp;·&nbsp;
 <a href="https://x.com/Jud_the_fifth">X</a> &nbsp;·&nbsp;
 <a href="https://www.linkedin.com/in/agboola-joel-23138526a/">LinkedIn</a> &nbsp;·&nbsp;
-<a href="https://agboola-joel.notion.site/JOEL-O-AGBOOLA-2417cf9e407280769c38d332dd1764b6">Portfolio</a>
+<a href="[https://agboola-joel.notion.site/JOEL-O-AGBOOLA-2417cf9e407280769c38d332dd1764b6](https://juwelle.dev)">Portfolio</a>
 
 </div>
 
